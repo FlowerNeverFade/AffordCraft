@@ -64,7 +64,7 @@
 ## 🚀 Installation
 
 ```bash
-git clone https://github.com/AffordCraft/AffordCraft.git
+git clone https://github.com/FlowerNeverFade/AffordCraft.git
 cd AffordCraft
 ```
 
