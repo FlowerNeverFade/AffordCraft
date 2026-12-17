@@ -5,6 +5,10 @@
 <h2 align="center">AffordCraft: Scalable Construction of Task-Ready Simulation Assets from Single Images</h2>
 
 <p align="center">
+  <b>ICLR 2027</b>
+</p>
+
+<p align="center">
   <b>Haoyun Yang</b><sup>1,2</sup>&emsp;
   <b>Xueyang Zhou</b><sup>1,3</sup>&emsp;
   <b>Ziyi Xie</b><sup>1,4</sup>&emsp;
@@ -27,16 +31,18 @@
 </h3>
 
 <p align="center">
-  <a href="https://www.python.org/"><img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-475569?style=flat-square&logo=python&logoColor=white&labelColor=64748b" height="22"/></a>&nbsp;
-  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/License-MIT-475569?style=flat-square&labelColor=64748b" height="22"/></a>&nbsp;
-  <a href="https://developer.nvidia.com/isaac/sim"><img alt="Isaac Sim 5.1" src="https://img.shields.io/badge/Isaac_Sim-5.1-475569?style=flat-square&logo=nvidia&logoColor=76B900&labelColor=64748b" height="22"/></a>&nbsp;
-  <a href="https://affordcraft.github.io/"><img alt="Project page" src="https://img.shields.io/badge/Project-Page-475569?style=flat-square&labelColor=64748b" height="22"/></a>
+  <a href="https://arxiv.org/abs/2610.06643"><img alt="ICLR 2027 Accepted" src="https://img.shields.io/badge/ICLR_2027-Accepted-ea580c?style=flat-square&labelColor=334155" height="22"/></a>&nbsp;
+  <a href="https://www.python.org/"><img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-3776ab?style=flat-square&logo=python&logoColor=white&labelColor=334155" height="22"/></a>&nbsp;
+  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/License-MIT-0d9488?style=flat-square&labelColor=334155" height="22"/></a>&nbsp;
+  <a href="https://developer.nvidia.com/isaac/sim"><img alt="Isaac Sim 5.1" src="https://img.shields.io/badge/Isaac_Sim-5.1-76b900?style=flat-square&logo=nvidia&logoColor=white&labelColor=334155" height="22"/></a>&nbsp;
+  <a href="https://affordcraft.github.io/"><img alt="Project page" src="https://img.shields.io/badge/Project-Page-0284c7?style=flat-square&labelColor=334155" height="22"/></a>
 </p>
 
 </div>
 
 ## 📰 News
 
+- **2026-12-16** — AffordCraft has been accepted to **ICLR 2027**!
 - **2026-12-02** — The updated paper is on arXiv as version 2: [arXiv:2610.06643](https://arxiv.org/abs/2610.06643).
 - **2026-12-01** — Added the code, records and data of the updated paper: task readiness of every method (human annotation with its items, images and labels, and an actuation test), the evaluation of the external methods with their native up axis, the selection study, the policy studies on unseen assets, held-out objects and stronger learners, and the conversion used in the real-robot experiments.
 - **2026-10-05** — The paper is on arXiv: [arXiv:2610.06643](https://arxiv.org/abs/2610.06643).
